@@ -1,16 +1,14 @@
-## Hi there 👋
+# მე ვარ Davit 👋
 
-<!--
-**revishvilidato/revishvilidato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ვსწავლობ front-endს კოლეჯ Skillwillში
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- **Languages:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 პროექტები
+- **[პროექტის სახელი](https://github.com/revishvilidato/project)**: მოკლე აღწერა
+
+## 📫 კონტაქტი
+- **GitHub:** https://github.com/revishvilidato
+- **Email:** revishvilidato48@gmail.com
